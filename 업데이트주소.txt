@@ -1,4 +1,4 @@
 # moon랩 자동업데이트 주소 (이 줄은 주석)
 # 아래 한 줄에 GitHub raw 기본주소를 적으면, moon랩이 검사할 때마다
 # 여기서 최신 애드웨어목록.txt / version.txt 를 자동으로 받아옵니다.
-https://raw.githubusercontent.com/moonseokhun/moonLab/main
+https://raw.githubusercontent.com/moonseokhun/moonreb/main
